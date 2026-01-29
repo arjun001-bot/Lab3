@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Webpage Height */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #333;
+    padding: 15px 40px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar li {
+    margin-right: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Layout for Grid */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 300px auto;
+    flex: 1;  
+}
+
+/* Rocket Image */
+.rocket {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+/* Planets Image */
+.planets {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+/* Space Robot Image */
+.rover {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+/* Text */
+.text {
+    grid-column: 2 / 4;
+    grid-row: 2;
+    background-color: #6f8f9f;
+    color: white;
+    padding: 25px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
